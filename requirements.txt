@@ -1,0 +1,20 @@
+# Core NLP / ML
+torch>=2.0
+transformers>=4.36
+datasets>=2.16
+evaluate>=0.4
+
+# Data handling
+numpy>=1.23
+pandas>=1.5
+scikit-learn>=1.2
+
+# Visualization (EDA / notebooks)
+matplotlib>=3.7
+seaborn>=0.12
+
+# App / demo
+streamlit>=1.30
+
+# Utilities
+tqdm>=4.65

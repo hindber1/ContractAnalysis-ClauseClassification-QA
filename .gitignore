@@ -1,0 +1,19 @@
+# Models
+results/
+outputs/
+tmp_trainer/
+checkpoint-*/
+*.pt
+*.bin
+*.safetensors
+
+# Datasets
+QA/datasets/
+ClauseClassification/dataset/
+
+# Python
+__pycache__/
+*.pyc
+
+# VSCode
+.vscode/

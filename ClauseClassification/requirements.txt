@@ -1,0 +1,19 @@
+# Clause Classification Pipeline & App
+# Python 3.8+
+
+# Data & ML (numpy<2 required: datasets torch formatter incompatible with NumPy 2.x)
+numpy>=1.21.0,<2
+pandas>=1.3.0
+scikit-learn>=1.0.0
+
+# Deep learning & transformers
+torch>=1.10.0
+transformers>=4.20.0
+datasets>=2.0.0
+
+# App
+streamlit>=1.20.0
+pdfplumber>=0.10.0
+
+# Optional: accelerate for faster training
+accelerate>=0.20.0
